@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="AwesomeRM: 奖励模型综述 - 系统性回顾奖励模型的用处、训练和挑战">
+  <meta property="og:title" content="AwesomeRM: 奖励模型综述"/>
+  <meta property="og:description" content="系统性回顾奖励模型的用处、训练和挑战"/>
+  <meta property="og:url" content="https://linjh1118.github.io/AwesomeRM"/>
+  
+  <meta name="twitter:title" content="AwesomeRM: 奖励模型综述">
+  <meta name="twitter:description" content="系统性回顾奖励模型的用处、训练和挑战">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="keywords" content="reward models, 奖励模型, RLHF, test-time scaling, reinforcement learning">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>AwesomeRM: 奖励模型综述</title>
+  
+  <!-- 字体和样式 -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@latest/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  
+  <style>
+    .publication-title {
+      color: #2c3e50;
+      font-weight: 600;
+    }
+    .author-block {
+      margin: 0 0.5rem;
+    }
+    .section-overview {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    .feature-card {
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      background: white;
+      height: 100%;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+    .icon-large {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .section-icon {
+      color: #3498db;
+    }
+    .content-section {
+      padding: 3rem 0;
+    }
+    .navbar-brand .title {
+      color: #2c3e50 !important;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar is-white" role="navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="#top">
+      <span class="title is-4">AwesomeRM</span>
+    </a>
+  </div>
+  
+  <div class="navbar-menu">
+    <div class="navbar-start">
+      <a class="navbar-item" href="#overview">概述</a>
+      <a class="navbar-item" href="#survey">综述内容</a>
+      <a class="navbar-item" href="#resources">资源</a>
+      <a class="navbar-item" href="#citation">引用</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 标题部分 -->
+<section class="hero is-medium" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">AwesomeRM: 奖励模型综述</h1>
+          <h2 class="subtitle is-3">系统性回顾奖励模型的用处、训练和挑战</h2>
+          
+          <div class="is-size-5 publication-authors" style="margin-top: 2rem;">
+            <span class="author-block">
+              <a href="https://linjh1118.github.io" target="_blank">林敬豪</a>
+            </span>
+          </div>
+          
+          <div class="column has-text-centered" style="margin-top: 2rem;">
+            <div class="publication-links">
+              <!-- GitHub链接 -->
+              <span class="link-block">
+                <a href="https://github.com/linjh1118/AwesomeRM" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fab fa-github"></i>
+                </span>
+                <span>GitHub</span>
+                </a>
+              </span>
+
+              <!-- 工具链接 -->
+              <span class="link-block">
+                <a href="tools/survey_agent" target="_blank"
+                class="external-link button is-normal is-rounded is-primary">
+                <span class="icon">
+                  <i class="fas fa-tools"></i>
+                </span>
+                <span>调研工具</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 概述部分 -->
+<section class="section section-overview" id="overview">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3" style="color: white;">项目概述</h2>
+        <div class="content has-text-justified" style="color: white; font-size: 1.1rem;">
+          <p>
+            本项目致力于提供奖励模型（Reward Models）领域的全面综述。随着RLHF (Reinforcement Learning from Human Feedback)和test-time scaling等技术的快速发展，奖励模型已成为现代AI系统的核心组件。本综述从三个维度深入分析奖励模型的现状与未来发展方向。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 综述内容 -->
+<section class="section content-section" id="survey">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">📚 综述内容</h2>
+    
+    <div class="columns">
+      <!-- 用处部分 -->
+      <div class="column">
+        <div class="feature-card box">
+          <div class="has-text-centered">
+            <span class="icon-large section-icon">
+              <i class="fas fa-rocket"></i>
+            </span>
+            <h3 class="title is-4">奖励模型的用处</h3>
+          </div>
+          <div class="content">
+            <p>深入分析奖励模型在现代AI系统中的核心作用：</p>
+            <ul>
+              <li><strong>Test-time Scaling:</strong> 提升推理时计算效率</li>
+              <li><strong>强化学习:</strong> 指导策略优化和决策过程</li>
+              <li><strong>数据清洗:</strong> 改进LLM训练数据质量</li>
+              <li><strong>偏序信号:</strong> 提供人类偏好的量化表示</li>
+            </ul>
+            <div class="has-text-centered" style="margin-top: 1rem;">
+              <a href="https://hcne7hxrqjcv.feishu.cn/wiki/KgXwwGpfzi2AblkHJ5TcFAllnCe" 
+                 target="_blank" class="button is-primary is-small">
+                详细阅读
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 训练部分 -->
+      <div class="column">
+        <div class="feature-card box">
+          <div class="has-text-centered">
+            <span class="icon-large section-icon">
+              <i class="fas fa-cogs"></i>
+            </span>
+            <h3 class="title is-4">奖励模型的训练</h3>
+          </div>
+          <div class="content">
+            <p>系统梳理奖励模型的训练方法和发展历程：</p>
+            <ul>
+              <li><strong>里程碑模型:</strong> 近年来重要的奖励模型回顾</li>
+              <li><strong>数据发展:</strong> 训练数据的演进脉络分析</li>
+              <li><strong>模型结构:</strong> 架构设计的变化趋势</li>
+              <li><strong>训练策略:</strong> 优化方法的创新发展</li>
+            </ul>
+            <div class="has-text-centered" style="margin-top: 1rem;">
+              <a href="https://hcne7hxrqjcv.feishu.cn/wiki/VGHUwtGxJiq3wkkivq0cLRdpn6b" 
+                 target="_blank" class="button is-primary is-small">
+                详细阅读
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 挑战部分 -->
+      <div class="column">
+        <div class="feature-card box">
+          <div class="has-text-centered">
+            <span class="icon-large section-icon">
+              <i class="fas fa-chart-line"></i>
+            </span>
+            <h3 class="title is-4">挑战与评估</h3>
+          </div>
+          <div class="content">
+            <p>分析奖励模型面临的关键挑战和评估方法：</p>
+            <ul>
+              <li><strong>评测基准:</strong> 主要benchmark的对比分析</li>
+              <li><strong>性能瓶颈:</strong> 当前模型的局限性分析</li>
+              <li><strong>改进方向:</strong> 亟待解决的技术问题</li>
+              <li><strong>未来展望:</strong> 发展趋势和机遇</li>
+            </ul>
+            <div class="has-text-centered" style="margin-top: 1rem;">
+              <a href="https://hcne7hxrqjcv.feishu.cn/wiki/Yi9dwkXzwisrPNkihI2cB3gqnrd" 
+                 target="_blank" class="button is-primary is-small">
+                详细阅读
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 资源部分 -->
+<section class="section has-background-light" id="resources">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">🛠️ 项目资源</h2>
+    
+    <div class="columns">
+      <div class="column">
+        <div class="box">
+          <h4 class="title is-5">
+            <span class="icon">
+              <i class="fas fa-search"></i>
+            </span>
+            智能调研工具
+          </h4>
+          <p>基于AI的论文搜索、分析和总结工具，支持批量处理和自动化综述生成。</p>
+          <div class="buttons">
+            <a href="tools/survey_agent" class="button is-primary is-small">
+              <span class="icon"><i class="fas fa-play"></i></span>
+              <span>使用工具</span>
+            </a>
+            <a href="tools/survey_agent/README.md" class="button is-light is-small">
+              <span class="icon"><i class="fas fa-book"></i></span>
+              <span>文档</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="column">
+        <div class="box">
+          <h4 class="title is-5">
+            <span class="icon">
+              <i class="fas fa-file-alt"></i>
+            </span>
+            综述文档
+          </h4>
+          <p>详细的综述内容，包含三个主要方面的深入分析和相关资料链接。</p>
+          <div class="buttons">
+            <a href="survey/" class="button is-primary is-small">
+              <span class="icon"><i class="fas fa-folder-open"></i></span>
+              <span>浏览文档</span>
+            </a>
+            <a href="survey/readme.md" class="button is-light is-small">
+              <span class="icon"><i class="fas fa-info"></i></span>
+              <span>概述</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="column">
+        <div class="box">
+          <h4 class="title is-5">
+            <span class="icon">
+              <i class="fas fa-code-branch"></i>
+            </span>
+            开源贡献
+          </h4>
+          <p>欢迎研究者贡献新的论文、工具或改进建议，共同完善奖励模型知识体系。</p>
+          <div class="buttons">
+            <a href="https://github.com/linjh1118/AwesomeRM/issues" class="button is-primary is-small">
+              <span class="icon"><i class="fas fa-plus"></i></span>
+              <span>提交建议</span>
+            </a>
+            <a href="https://github.com/linjh1118/AwesomeRM/pulls" class="button is-light is-small">
+              <span class="icon"><i class="fas fa-code-branch"></i></span>
+              <span>贡献代码</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 联系和引用 -->
+<section class="section" id="citation">
+  <div class="container is-max-desktop">
+    <div class="columns">
+      <div class="column">
+        <h3 class="title is-4">📧 联系方式</h3>
+        <div class="content">
+          <p>如有疑问或建议，欢迎通过以下方式联系：</p>
+          <ul>
+            <li><strong>GitHub Issues:</strong> <a href="https://github.com/linjh1118/AwesomeRM/issues">提交问题</a></li>
+            <li><strong>个人主页:</strong> <a href="https://linjh1118.github.io">linjh1118.github.io</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="column">
+        <h3 class="title is-4">📖 引用信息</h3>
+        <div class="content">
+          <p>如果本项目对您的研究有帮助，欢迎引用：</p>
+          <pre style="background: #f5f5f5; padding: 1rem; border-radius: 5px; overflow-x: auto;"><code>@misc{lin2025awesomerm,
+  title={AwesomeRM: 奖励模型综述},
+  author={林敬豪},
+  year={2025},
+  url={https://github.com/linjh1118/AwesomeRM}
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="content has-text-centered">
+    <p>
+      <strong>AwesomeRM</strong> by <a href="https://linjh1118.github.io">林敬豪</a>. 
+      本项目采用 <a href="https://opensource.org/licenses/MIT">MIT</a> 开源许可证。
+    </p>
+    <p>
+      <a href="https://github.com/linjh1118/AwesomeRM" class="button is-light is-small">
+        <span class="icon"><i class="fab fa-github"></i></span>
+        <span>GitHub</span>
+      </a>
+    </p>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<script>
+// 平滑滚动
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// 导航栏响应式菜单
+document.addEventListener('DOMContentLoaded', () => {
+  const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+  
+  if ($navbarBurgers.length > 0) {
+    $navbarBurgers.forEach( el => {
+      el.addEventListener('click', () => {
+        const target = el.dataset.target;
+        const $target = document.getElementById(target);
+        el.classList.toggle('is-active');
+        $target.classList.toggle('is-active');
+      });
+    });
+  }
+});
+</script>
+
+</body>
+</html>
