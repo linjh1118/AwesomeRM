@@ -1,0 +1,4581 @@
+[
+  {
+    "id": "yue2025survey",
+    "type": "article",
+    "title": "A survey of large language model agents for question answering",
+    "authors": "Yue, Murong",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.19213",
+    "arxiv": "2503.19213",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "agent"
+    ]
+  },
+  {
+    "id": "zhang2025survey",
+    "type": "article",
+    "title": "A Survey on Test-Time Scaling in Large Language Models: What, How, Where, and How Well?",
+    "authors": "Zhang, Qiyuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.24235",
+    "arxiv": "2503.24235",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shao2025deepseekmathv2selfverifiablemathematicalreasoning",
+    "type": "misc",
+    "title": "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning",
+    "authors": "Zhihong Shao et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "arxiv": "2511.22570",
+    "url": "https://arxiv.org/abs/2511.22570",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "team2025gemma",
+    "type": "article",
+    "title": "Gemma 3 technical report",
+    "authors": "Team, Gemma et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.19786",
+    "arxiv": "2503.19786",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yang2025qwen3",
+    "type": "article",
+    "title": "Qwen3 technical report",
+    "authors": "Yang, An et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.09388",
+    "arxiv": "2505.09388",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zheng2025survey",
+    "type": "article",
+    "title": "A Survey of Process Reward Models: From Outcome Signals to Process Supervisions for Large Language Models",
+    "authors": "Zheng, Congming et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.08049",
+    "arxiv": "2510.08049",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "yu2025reward",
+    "type": "article",
+    "title": "Reward Models in Deep Reinforcement Learning: A Survey",
+    "authors": "Yu, Rui et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.15421",
+    "arxiv": "2506.15421",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2025enhancing",
+    "type": "article",
+    "title": "Enhancing Large Language Model Reasoning with Reward Models: An Analytical Survey",
+    "authors": "Liu, Qiyuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.01925",
+    "arxiv": "2510.01925",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhong2025comprehensive",
+    "type": "article",
+    "title": "A comprehensive survey of reward models: Taxonomy, applications, challenges, and future",
+    "authors": "Zhong, Jialun et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.12328",
+    "arxiv": "2504.12328",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wu2025sailing",
+    "type": "article",
+    "title": "Sailing by the Stars: A Survey on Reward Models and Learning Strategies for Learning from Rewards",
+    "authors": "Wu, Xiaobao",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.02686",
+    "arxiv": "2505.02686",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025diffusion",
+    "type": "article",
+    "title": "Diffusion model as a noise-aware latent reward model for step-level preference optimization",
+    "authors": "Zhang, Tao et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.01051",
+    "arxiv": "2502.01051",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "ma2025hpsv3",
+    "type": "inproceedings",
+    "title": "Hpsv3: Towards wide-spectrum human preference score",
+    "authors": "Ma, Yuhang et al.",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "song2025prmbench",
+    "type": "article",
+    "title": "PRMBench: A fine-grained and challenging benchmark for process-level reward models",
+    "authors": "Song, Mingyang et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.03124",
+    "arxiv": "2501.03124",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2025helpsteer3",
+    "type": "article",
+    "title": "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages",
+    "authors": "Wang, Zhilin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.11475",
+    "arxiv": "2505.11475",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025bradley",
+    "type": "article",
+    "title": "Bradley-terry and multi-objective reward modeling are complementary",
+    "authors": "Zhang, Zhiwei et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.07375",
+    "arxiv": "2507.07375",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2025unified",
+    "type": "article",
+    "title": "Unified reward model for multimodal understanding and generation",
+    "authors": "Wang, Yibin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.05236",
+    "arxiv": "2503.05236",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "guo2025can",
+    "type": "article",
+    "title": "Can We Generate Images with CoT? Let's Verify and Reinforce Image Generation Step by Step",
+    "authors": "Guo, Ziyu et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.13926",
+    "arxiv": "2501.13926",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025unified2",
+    "type": "article",
+    "title": "Unified multimodal chain-of-thought reward model through reinforcement fine-tuning",
+    "authors": "Wang, Yibin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.03318",
+    "arxiv": "2505.03318",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wu2025visualquality",
+    "type": "article",
+    "title": "VisualQuality-R1: Reasoning-Induced Image Quality Assessment via Reinforcement Learning to Rank",
+    "authors": "Wu, Tianhe et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.14460",
+    "arxiv": "2505.14460",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "li2025generalist",
+    "type": "article",
+    "title": "Generalist Reward Models: Found Inside Large Language Models",
+    "authors": "Li, Yi-Chen et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.23235",
+    "arxiv": "2506.23235",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "guo2025reward",
+    "type": "article",
+    "title": "Reward Inside the Model: A Lightweight Hidden-State Reward Model for LLM's Best-of-N sampling",
+    "authors": "Guo, Jizhou, Wu, Zhaomin, Yu, Philip S",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.12225",
+    "arxiv": "2505.12225",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025co",
+    "type": "article",
+    "title": "Co-reward: Self-supervised reinforcement learning for large language model reasoning via contrastive agreement",
+    "authors": "Zhang, Zizhuo et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.00410",
+    "arxiv": "2508.00410",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhang2025process",
+    "type": "article",
+    "title": "Process-based self-rewarding language models",
+    "authors": "Zhang, Shimao et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.03746",
+    "arxiv": "2503.03746",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "tu2025vilbench",
+    "type": "article",
+    "title": "Vilbench: A suite for vision-language process reward modeling",
+    "authors": "Tu, Haoqin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.20271",
+    "arxiv": "2503.20271",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "chen2025vrprm",
+    "type": "article",
+    "title": "Vrprm: Process reward modeling via visual reasoning",
+    "authors": "Chen, Xinquan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.03556",
+    "arxiv": "2508.03556",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhu2025eduflow",
+    "type": "article",
+    "title": "EduFlow: Advancing MLLMs' Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique",
+    "authors": "Zhu, Chenglin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.09374",
+    "arxiv": "2507.09374",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gao2025benchmarking",
+    "type": "article",
+    "title": "Benchmarking multimodal cot reward model stepwise by visual program",
+    "authors": "Gao, Minghe et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.06606",
+    "arxiv": "2504.06606",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025visualprm",
+    "type": "article",
+    "title": "Visualprm: An effective process reward model for multimodal reasoning",
+    "authors": "Wang, Weiyun et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.10291",
+    "arxiv": "2503.10291",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025athena",
+    "type": "article",
+    "title": "Athena: Enhancing Multimodal Reasoning with Data-efficient Process Reward Models",
+    "authors": "Wang, Shuai et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.09532",
+    "arxiv": "2506.09532",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "luo2025ursa",
+    "type": "article",
+    "title": "Ursa: Understanding and verifying chain-of-thought reasoning in multimodal mathematics",
+    "authors": "Luo, Ruilin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.04686",
+    "arxiv": "2501.04686",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "hu2025prm",
+    "type": "article",
+    "title": "PRM-BAS: Enhancing Multimodal Reasoning through PRM-guided Beam Annealing Search",
+    "authors": "Hu, Pengfei et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.10222",
+    "arxiv": "2504.10222",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "du2025mm",
+    "type": "article",
+    "title": "MM-PRM: Enhancing Multimodal Mathematical Reasoning with Scalable Step-Level Supervision",
+    "authors": "Du, Lingxiao et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.13427",
+    "arxiv": "2505.13427",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "cao2025dreamprm",
+    "type": "article",
+    "title": "DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning",
+    "authors": "Cao, Qi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.20241",
+    "arxiv": "2505.20241",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "chen2025unveiling",
+    "type": "article",
+    "title": "Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards",
+    "authors": "Chen, Honghao et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.19003",
+    "arxiv": "2509.19003",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "cao2025dreamprm1",
+    "type": "article",
+    "title": "DreamPRM-1.5: Unlocking the Potential of Each Instance for Multimodal Process Reward Model Training",
+    "authors": "Cao, Qi, Xie, Pengtao",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.05542",
+    "arxiv": "2509.05542",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "ruan2025vlrmbench",
+    "type": "article",
+    "title": "Vlrmbench: A comprehensive and challenging benchmark for vision-language reward models",
+    "authors": "Ruan, Jiacheng et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.07478",
+    "arxiv": "2503.07478",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "yasunaga2025multimodal",
+    "type": "article",
+    "title": "Multimodal rewardbench: Holistic evaluation of reward models for vision language models",
+    "authors": "Yasunaga, Michihiro, Zettlemoyer, Luke, Ghazvininejad, Marjan",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.14191",
+    "arxiv": "2502.14191",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "li2025vl",
+    "type": "inproceedings",
+    "title": "VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models",
+    "authors": "Li, Lei et al.",
+    "year": "2025",
+    "venue": "Proceedings of the Computer Vision and Pattern Recognition Conference",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhou2025libra",
+    "type": "article",
+    "title": "Libra: Assessing and improving reward model by learning to think",
+    "authors": "Zhou, Meng et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.21645",
+    "arxiv": "2507.21645",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "ding2025med",
+    "type": "article",
+    "title": "Med-RewardBench: Benchmarking Reward Models and Judges for Medical Multimodal Large Language Models",
+    "authors": "Ding, Meidan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.21430",
+    "arxiv": "2508.21430",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal",
+      "medical"
+    ]
+  },
+  {
+    "id": "yan2025verifybench",
+    "type": "article",
+    "title": "VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models",
+    "authors": "Yan, Yuchen et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.15801",
+    "arxiv": "2505.15801",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "malik2025rewardbench",
+    "type": "article",
+    "title": "RewardBench 2: Advancing Reward Model Evaluation",
+    "authors": "Malik, Saumya et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.01937",
+    "arxiv": "2506.01937",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "men2025agent",
+    "type": "article",
+    "title": "Agent-RewardBench: Towards a Unified Benchmark for Reward Modeling across Perception, Planning, and Safety in Real-World Multimodal Agents",
+    "authors": "Men, Tianyi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.21252",
+    "arxiv": "2506.21252",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal",
+      "agent"
+    ]
+  },
+  {
+    "id": "yu2025rip",
+    "type": "article",
+    "title": "Rip: Better models by survival of the fittest prompts",
+    "authors": "Yu, Ping et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.18578",
+    "arxiv": "2501.18578",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "pala2025error",
+    "type": "article",
+    "title": "Error Typing for Smarter Rewards: Improving Process Reward Models with Error-Aware Hierarchical Supervision",
+    "authors": "Pala, Tej Deep et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.19706",
+    "arxiv": "2505.19706",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "sun2025uncertainty",
+    "type": "inproceedings",
+    "title": "Uncertainty and influence aware reward model refinement for reinforcement learning from human feedback",
+    "authors": "Sun, Zexu et al.",
+    "year": "2025",
+    "venue": "The Thirteenth International Conference on Learning Representations",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "bai2025judgesql",
+    "type": "article",
+    "title": "JudgeSQL: Reasoning over SQL Candidates with Weighted Consensus Tournament",
+    "authors": "Bai, Jiayuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.15560",
+    "arxiv": "2510.15560",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "chen2025coverage",
+    "type": "article",
+    "title": "The Coverage Principle: How Pre-training Enables Post-Training",
+    "authors": "Chen, Fan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.15020",
+    "arxiv": "2510.15020",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "alkiek2025big",
+    "type": "article",
+    "title": "Big Reasoning with Small Models: Instruction Retrieval at Inference Time",
+    "authors": "Alkiek, Kenan, Jurgens, David, Vydiswaran, Vinod",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.13935",
+    "arxiv": "2510.13935",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhou2025seeing",
+    "type": "article",
+    "title": "Seeing and Knowing in the Wild: Open-domain Visual Entity Recognition with Large-scale Knowledge Graphs via Contrastive Learning",
+    "authors": "Zhou, Hongkuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.13675",
+    "arxiv": "2510.13675",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025towards",
+    "type": "article",
+    "title": "Towards Inference-time Scaling for Continuous Space Reasoning",
+    "authors": "Wang, Minghan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.12167",
+    "arxiv": "2510.12167",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "guo2025rethinking",
+    "type": "article",
+    "title": "Rethinking Agentic Workflows: Evaluating Inference-Based Test-Time Scaling Strategies in Text2SQL Tasks",
+    "authors": "Guo, Jiajing et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.10885",
+    "arxiv": "2510.10885",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "agent"
+    ]
+  },
+  {
+    "id": "ye2025genpilot",
+    "type": "article",
+    "title": "GenPilot: A Multi-Agent System for Test-Time Prompt Optimization in Image Generation",
+    "authors": "Ye, Wen et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.07217",
+    "arxiv": "2510.07217",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal",
+      "agent"
+    ]
+  },
+  {
+    "id": "zou2025tattoo",
+    "type": "article",
+    "title": "TaTToo: Tool-Grounded Thinking PRM for Test-Time Scaling in Tabular Reasoning",
+    "authors": "Zou, Jiaru et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.06217",
+    "arxiv": "2510.06217",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "agent"
+    ]
+  },
+  {
+    "id": "wang2025agentar",
+    "type": "article",
+    "title": "Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling",
+    "authors": "Wang, Pengfei et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.24403",
+    "arxiv": "2509.24403",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "agent"
+    ]
+  },
+  {
+    "id": "ong2025training",
+    "type": "article",
+    "title": "Training Vision-Language Process Reward Models for Test-Time Scaling in Multimodal Reasoning: Key Insights and Lessons Learned",
+    "authors": "Ong, Brandon et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.23250",
+    "arxiv": "2509.23250",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "verma2025thinking",
+    "type": "article",
+    "title": "Thinking While Listening: Simple Test Time Scaling For Audio Classification",
+    "authors": "Verma, Prateek, Pilanci, Mert",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.19676",
+    "arxiv": "2509.19676",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2025balm",
+    "type": "article",
+    "title": "BALM-TSF: Balanced Multimodal Alignment for LLM-Based Time Series Forecasting",
+    "authors": "Zhou, Shiqiao, Sch{\\",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.00622",
+    "arxiv": "2509.00622",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "unsal2025easyarc",
+    "type": "article",
+    "title": "EasyARC: Evaluating Vision Language Models on True Visual Reasoning",
+    "authors": "Unsal, Mert, Akkus, Aylin",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.11595",
+    "arxiv": "2506.11595",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025llm",
+    "type": "article",
+    "title": "LLM $$\\backslash$times $ MapReduce-V2: Entropy-Driven Convolutional Test-Time Scaling for Generating Long-Form Articles from Extremely Long Resources",
+    "authors": "Wang, Haoyu et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.05732",
+    "arxiv": "2504.05732",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2025video",
+    "type": "article",
+    "title": "Video-t1: Test-time scaling for video generation",
+    "authors": "Liu, Fangfu et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.18942",
+    "arxiv": "2503.18942",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "li2025metal",
+    "type": "article",
+    "title": "Metal: A multi-agent framework for chart generation with test-time scaling",
+    "authors": "Li, Bingxuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.17651",
+    "arxiv": "2502.17651",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "agent"
+    ]
+  },
+  {
+    "id": "muennighoff2025s1",
+    "type": "article",
+    "title": "s1: Simple test-time scaling",
+    "authors": "Muennighoff, Niklas et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.19393",
+    "arxiv": "2501.19393",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "atamanenko2025tts",
+    "type": "article",
+    "title": "TTS-1 Technical Report",
+    "authors": "Atamanenko, Oleg et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.21138",
+    "arxiv": "2507.21138",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gao2025differentiable",
+    "type": "article",
+    "title": "Differentiable Reward Optimization for LLM based TTS system",
+    "authors": "Gao, Changfeng, Du, Zhihao, Zhang, Shiliang",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2507.05911",
+    "arxiv": "2507.05911",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "venktesh2025trust",
+    "type": "article",
+    "title": "Trust but verify! a survey on verification design for test-time scaling",
+    "authors": "Venktesh, V, Rathee, Mandeep, Anand, Avishek",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.16665",
+    "arxiv": "2508.16665",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "xu2025doubly",
+    "type": "article",
+    "title": "Doubly Robust Alignment for Large Language Models",
+    "authors": "Xu, Erhan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.01183",
+    "arxiv": "2506.01183",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "cui2025process",
+    "type": "article",
+    "title": "Process reinforcement through implicit rewards",
+    "authors": "Cui, Ganqu et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.01456",
+    "arxiv": "2502.01456",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "hu2025reinforce++",
+    "type": "article",
+    "title": "Reinforce++: An efficient rlhf algorithm with robustness to both prompt and reward models",
+    "authors": "Hu, Jian et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.03262",
+    "arxiv": "2501.03262",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "chen2025discriminative",
+    "type": "article",
+    "title": "Discriminative Policy Optimization for Token-Level Reward Models",
+    "authors": "Chen, Hongzhan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.23363",
+    "arxiv": "2505.23363",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025aligndistil",
+    "type": "article",
+    "title": "Aligndistil: Token-level language model alignment as adaptive policy distillation",
+    "authors": "Zhang, Songming et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.02832",
+    "arxiv": "2503.02832",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2025sequence",
+    "type": "inproceedings",
+    "title": "Sequence to sequence reward modeling: Improving rlhf by language feedback",
+    "authors": "Zhou, Jiayi et al.",
+    "year": "2025",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "sun2025reusing",
+    "type": "article",
+    "title": "Reusing Embeddings: Reproducible Reward Model Research in Large Language Model Alignment without GPUs",
+    "authors": "Sun, Hao et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.04357",
+    "arxiv": "2502.04357",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "lambert2025reinforcement",
+    "type": "article",
+    "title": "Reinforcement learning from human feedback",
+    "authors": "Lambert, Nathan",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.12501",
+    "arxiv": "2504.12501",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "fu2025reward",
+    "type": "article",
+    "title": "Reward shaping to mitigate reward hacking in rlhf",
+    "authors": "Fu, Jiayi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.18770",
+    "arxiv": "2502.18770",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "miao2025energy",
+    "type": "article",
+    "title": "The energy loss phenomenon in rlhf: A new perspective on mitigating reward hacking",
+    "authors": "Miao, Yuchun et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.19358",
+    "arxiv": "2501.19358",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "tarek2025reward",
+    "type": "article",
+    "title": "Reward Hacking Mitigation using Verifiable Composite Rewards",
+    "authors": "Tarek, Mirza Farhan Bin, Beheshti, Rahmatollah",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.15557",
+    "arxiv": "2509.15557",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025codedpo",
+    "type": "inproceedings",
+    "title": "Codedpo: Aligning code models with self generated and verified source code",
+    "authors": "Zhang, Kechi et al.",
+    "year": "2025",
+    "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "guo2025deepseek",
+    "type": "article",
+    "title": "Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning",
+    "authors": "Guo, Daya et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.12948",
+    "arxiv": "2501.12948",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhang2025structvrm",
+    "type": "article",
+    "title": "StructVRM: Aligning Multimodal Reasoning with Structured and Verifiable Reward Models",
+    "authors": "Zhang, Xiangxiang et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.05383",
+    "arxiv": "2508.05383",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "dai2025captions",
+    "type": "article",
+    "title": "From captions to rewards (carevl): Leveraging large language model experts for enhanced reward modeling in large vision-language models",
+    "authors": "Dai, Muzhi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.06260",
+    "arxiv": "2503.06260",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "chen2025eqa",
+    "type": "article",
+    "title": "EQA-RM: A Generative Embodied Reward Model with Test-time Scaling",
+    "authors": "Chen, Yuhang, Tan, Zhen, Chen, Tianlong",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.10389",
+    "arxiv": "2506.10389",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "manas2025controlling",
+    "type": "inproceedings",
+    "title": "Controlling Multimodal LLMs via Reward-guided Decoding",
+    "authors": "Ma{\\~n",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "moratelli2025fluent",
+    "type": "inproceedings",
+    "title": "Fluent and Accurate Image Captioning with a Self-Trained Reward Model",
+    "authors": "Moratelli, Nicholas et al.",
+    "year": "2025",
+    "venue": "International Conference on Pattern Recognition",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "bao2025erfc",
+    "type": "article",
+    "title": "ERFC: Energy-Aware Reinforcement Feedback Calibration for Zero-shot Captioning",
+    "authors": "Bao, Qianyue et al.",
+    "year": "2025",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "xing2025caprl",
+    "type": "article",
+    "title": "CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning",
+    "authors": "Xing, Long et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.22647",
+    "arxiv": "2509.22647",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "ji2025safe",
+    "type": "article",
+    "title": "Safe RLHF-V: Safe Reinforcement Learning from Multi-modal Human Feedback",
+    "authors": "Ji, Jiaming et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2503.17682",
+    "arxiv": "2503.17682",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2025rovrm",
+    "type": "inproceedings",
+    "title": "Rovrm: A robust visual reward model optimized via auxiliary textual preference data",
+    "authors": "Wang, Chenglong et al.",
+    "year": "2025",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zang2025internlm",
+    "type": "article",
+    "title": "Internlm-xcomposer2. 5-reward: A simple yet effective multi-modal reward model",
+    "authors": "Zang, Yuhang et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2501.12368",
+    "arxiv": "2501.12368",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2025generative",
+    "type": "article",
+    "title": "Generative RLHF-V: Learning Principles from Multi-modal Human Preference",
+    "authors": "Zhou, Jiayi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.18531",
+    "arxiv": "2505.18531",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025basereward",
+    "type": "article",
+    "title": "BaseReward: A Strong Baseline for Multimodal Reward Model",
+    "authors": "Zhang, Yi-Fan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.16127",
+    "arxiv": "2509.16127",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "ji2025wavreward",
+    "type": "article",
+    "title": "WavReward: Spoken Dialogue Models With Generalist Reward Evaluators",
+    "authors": "Ji, Shengpeng et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.09558",
+    "arxiv": "2505.09558",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "sorokin2025imagerefl",
+    "type": "article",
+    "title": "ImageReFL: Balancing Quality and Diversity in Human-Aligned Diffusion Models",
+    "authors": "Sorokin, Dmitrii et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.22569",
+    "arxiv": "2505.22569",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "bahng2025cycle",
+    "type": "article",
+    "title": "Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences",
+    "authors": "Bahng, Hyojin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.02095",
+    "arxiv": "2506.02095",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "karthik2025scalable",
+    "type": "inproceedings",
+    "title": "Scalable ranked preference optimization for text-to-image generation",
+    "authors": "Karthik, Shyamgopal et al.",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "lee2025calibrated",
+    "type": "inproceedings",
+    "title": "Calibrated multi-preference optimization for aligning diffusion models",
+    "authors": "Lee, Kyungmin et al.",
+    "year": "2025",
+    "venue": "Proceedings of the Computer Vision and Pattern Recognition Conference",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gong2025onereward",
+    "type": "article",
+    "title": "Onereward: Unified mask-guided image generation via multi-task human preference learning",
+    "authors": "Gong, Yuan et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.21066",
+    "arxiv": "2508.21066",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2025pref",
+    "type": "article",
+    "title": "Pref-grpo: Pairwise preference reward-based grpo for stable text-to-image reinforcement learning",
+    "authors": "Wang, Yibin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2508.20751",
+    "arxiv": "2508.20751",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wu2025rewarddance",
+    "type": "article",
+    "title": "Rewarddance: Reward scaling in visual generation",
+    "authors": "Wu, Jie et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2509.08826",
+    "arxiv": "2509.08826",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "xue2025dancegrpo",
+    "type": "article",
+    "title": "DanceGRPO: Unleashing GRPO on Visual Generation",
+    "authors": "Xue, Zeyue et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2505.07818",
+    "arxiv": "2505.07818",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhang2025boosting",
+    "type": "article",
+    "title": "Boosting chart-to-code generation in mllm via dual preference-guided refinement",
+    "authors": "Zhang, Zhihan, Cao, Yixin, Liao, Lizi",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.02906",
+    "arxiv": "2504.02906",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "zhou2025multimodal",
+    "type": "inproceedings",
+    "title": "Multimodal LLMs as Customized Reward Models for Text-to-Image Generation",
+    "authors": "Zhou, Shijie et al.",
+    "year": "2025",
+    "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "ye2025robust",
+    "type": "article",
+    "title": "Robust reinforcement learning from human feedback for large language models fine-tuning",
+    "authors": "Ye, Kai et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.03784",
+    "arxiv": "2504.03784",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "he2025pareto",
+    "type": "inproceedings",
+    "title": "Pareto multi-objective alignment for language models",
+    "authors": "He, Qiang, Maghsudi, Setareh",
+    "year": "2025",
+    "venue": "Joint European Conference on Machine Learning and Knowledge Discovery in Databases",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Dorner2025ROCnreroll",
+    "type": "article",
+    "title": "ROC-n-reroll: How verifier imperfection affects test-time scaling",
+    "authors": "Florian E. Dorner et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2507.12399",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Wang2025STBoN",
+    "type": "article",
+    "title": "Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding",
+    "authors": "Yiming Wang et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2503.01422",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Verdun2025SoftBoN",
+    "type": "article",
+    "title": "Soft Best-of-n Sampling for Model Alignment",
+    "authors": "Claudio Mayrink Verdun et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2505.03156",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Tang2025CarBoN",
+    "type": "article",
+    "title": "CarBoN: Calibrated Best-of-N Sampling Improves Test-time Reasoning",
+    "authors": "Yung-Chen Tang, Pin-Yu Chen, Andrea Cavallaro",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2510.15674",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "Montgomery2025BudgetAwareTTS",
+    "type": "article",
+    "title": "Budget-aware Test-time Scaling via Discriminative Verification",
+    "authors": "Kyle Montgomery et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2510.14913",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Ghasemabadi2025IntrinsicConfidence",
+    "type": "article",
+    "title": "Guided by Gut: Efficient Test-Time Scaling with Reinforced Intrinsic Confidence",
+    "authors": "Amirhosein Ghasemabadi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2505.20325",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Wang2025_MCTSJudge",
+    "type": "article",
+    "title": "MCTS-Judge: Test-Time Scaling in LLM-as-a-Judge for Code Correctness Evaluation",
+    "authors": "Yutong Wang, et~al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2502.12468",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "Cui2025_DREAM",
+    "type": "article",
+    "title": "Adaptive Test-Time Reasoning via Reward-Guided Dual-Phase Search (DREAM)",
+    "authors": "Y. Cui, et~al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2509.25420",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "Ghasemabadi2025_GuidedByGut",
+    "type": "article",
+    "title": "Guided by Gut: Efficient Test-Time Scaling with Reinforced Intrinsic Confidence",
+    "authors": "Amirhosein Ghasemabadi et al.",
+    "year": "2025",
+    "venue": "arXiv preprint",
+    "arxiv": "2505.20325",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Xiong2025SelfRewarding",
+    "type": "article",
+    "title": "Self-rewarding correction for mathematical reasoning",
+    "authors": "Wei Xiong et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2502.19613",
+    "arxiv": "2502.19613",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "madaan2025multilevel",
+    "type": "inproceedings",
+    "title": "Multilevel Feedback Strategy",
+    "authors": "Madaan, A., others",
+    "year": "2025",
+    "venue": "Proceedings of NeurIPS 2025",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Multilevel+Feedback+Strategy&author=A+Madaan&publication_year=2025",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025expanded",
+    "type": "inproceedings",
+    "title": "Expanded Reward Mechanism for Scaling",
+    "authors": "Zhang, Y., others",
+    "year": "2025",
+    "venue": "Proceedings of ICLR 2025",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Expanded+Reward+Mechanism+for+Scaling&author=Y+Zhang&publication_year=2025",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "duan2025efficient",
+    "type": "article",
+    "title": "Efficient process reward model training via active learning",
+    "authors": "Duan, Keyu et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2504.10559",
+    "arxiv": "2504.10559",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "jian2025patarm",
+    "type": "article",
+    "title": "PaTaRM: Bridging Pairwise and Pointwise Signals via Preference-Aware Task-Adaptive Reward Modeling",
+    "authors": "Jian, Ai et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2510.24235",
+    "arxiv": "2510.24235",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "sun2025freeprm",
+    "type": "article",
+    "title": "FreePRM: Training Process Reward Models Without Ground Truth Process Labels",
+    "authors": "Sun, Lin et al.",
+    "year": "2025",
+    "venue": "arXiv preprint arXiv:2506.03570",
+    "arxiv": "2506.03570",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "RRM",
+    "type": "article",
+    "title": "Reward Reasoning Model (RRM)",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2025",
+    "venue": "Proceedings of the International Conference on Learning Representations (ICLR)",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2505.14674",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "SCR-RM",
+    "type": "article",
+    "title": "Self-Correcting Reasoning with Reward Model: Enhancing Test-Time Scaling Through Iterative Feedback",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2025",
+    "venue": "Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2401.12457",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "DSC-RM",
+    "type": "article",
+    "title": "Dynamic Self-Correction Framework for Test-Time Scaling in Large Language Models",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2025",
+    "venue": "Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2503.04568",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Tang2025LongRMRA",
+    "type": "article",
+    "title": "LongRM: Revealing and Unlocking the Context Boundary of Reward Modeling",
+    "authors": "Zecheng Tang et al.",
+    "year": "2025",
+    "venue": "ArXiv",
+    "arxiv": "",
+    "url": "https://api.semanticscholar.org/CorpusID:281892080",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "dou-etal-2025-lost",
+    "type": "inproceedings",
+    "title": "Lost in the Context: Insufficient and Distracted Attention to Contexts in Preference Modeling",
+    "authors": "Dou, Shihan  and\n      Chen, Jiayi  and\n      Huang, Chenhao  and\n      Chen, Feng  and\n      Chengzhi, Wei  and\n      Zheng, Huiyuan  and\n      Liu, Shichun  and\n      Liu, Yan  and\n      Liu, Chenxiao  and\n      Xin, Chao  and\n      Yan, Lin  and\n      Zhang, Zongzhang  and\n      Gui, Tao  and\n      Zhang, Qi  and\n      Huang, Xuanjing",
+    "year": "2025",
+    "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "arxiv": "",
+    "url": "https://aclanthology.org/2025.acl-long.285/",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "tang2025longrmrevealingunlockingcontext",
+    "type": "misc",
+    "title": "LongRM: Revealing and Unlocking the Context Boundary of Reward Modeling",
+    "authors": "Zecheng Tang et al.",
+    "year": "2025",
+    "venue": "arXiv",
+    "arxiv": "2510.06915",
+    "url": "https://arxiv.org/abs/2510.06915",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "xu2025large",
+    "type": "article",
+    "title": "Are large language models really good logical reasoners? a comprehensive evaluation and beyond",
+    "authors": "Xu, Fangzhi, others",
+    "year": "2025",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2025collm",
+    "type": "article",
+    "title": "Collm: Integrating collaborative embeddings into large language models for recommendation",
+    "authors": "Zhang, Yang, others",
+    "year": "2025",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2025comprehensive",
+    "type": "article",
+    "title": "A comprehensive survey on data augmentation",
+    "authors": "Wang, Zaitian, others",
+    "year": "2025",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "he2024llms",
+    "type": "article",
+    "title": "Llms meet multimodal generation and editing: A survey",
+    "authors": "He, Yingqing et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2405.19334",
+    "arxiv": "2405.19334",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "snell2024scaling",
+    "type": "article",
+    "title": "Scaling llm test-time compute optimally can be more effective than scaling model parameters",
+    "authors": "Snell, Charlie et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2408.03314",
+    "arxiv": "2408.03314",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "rame2024warm",
+    "type": "article",
+    "title": "Warm: On the benefits of weight averaged reward models",
+    "authors": "Ram{\\'e",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2401.12187",
+    "arxiv": "2401.12187",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "xu2024visionreward",
+    "type": "article",
+    "title": "Visionreward: Fine-grained multi-dimensional human preference learning for image and video generation",
+    "authors": "Xu, Jiazheng et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.21059",
+    "arxiv": "2412.21059",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2024multi",
+    "type": "article",
+    "title": "Multi-step problem solving through a verifier: An empirical analysis on model-induced process supervision",
+    "authors": "Wang, Zihan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.02658",
+    "arxiv": "2402.02658",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "luo2024improve",
+    "type": "article",
+    "title": "Improve mathematical reasoning in language models by automated process supervision",
+    "authors": "Luo, Liangchen et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.06592",
+    "arxiv": "2406.06592",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "yuan2024free",
+    "type": "article",
+    "title": "Free process rewards without process labels",
+    "authors": "Yuan, Lifan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.01981",
+    "arxiv": "2412.01981",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "cai2024internlm2",
+    "type": "article",
+    "title": "Internlm2 technical report",
+    "authors": "Cai, Zheng et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2403.17297",
+    "arxiv": "2403.17297",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yuan2024advancing",
+    "type": "article",
+    "title": "Advancing llm reasoning generalists with preference trees",
+    "authors": "Yuan, Lifan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2404.02078",
+    "arxiv": "2404.02078",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "frick2024evaluate",
+    "type": "article",
+    "title": "How to evaluate reward models for rlhf",
+    "authors": "Frick, Evan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.14872",
+    "arxiv": "2410.14872",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2024helpsteer",
+    "type": "article",
+    "title": "Helpsteer 2: Open-source dataset for training top-performing reward models",
+    "authors": "Wang, Zhilin et al.",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "adler2024nemotron",
+    "type": "article",
+    "title": "Nemotron-4 340b technical report",
+    "authors": "Adler, Bo et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.11704",
+    "arxiv": "2406.11704",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2024interpretable",
+    "type": "article",
+    "title": "Interpretable preferences via multi-objective reward modeling and mixture-of-experts",
+    "authors": "Wang, Haoxiang et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.12845",
+    "arxiv": "2406.12845",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "winata2024metametrics",
+    "type": "article",
+    "title": "Metametrics: Calibrating metrics for generation tasks using human preferences",
+    "authors": "Winata, Genta Indra et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.02381",
+    "arxiv": "2410.02381",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhang2024learning",
+    "type": "inproceedings",
+    "title": "Learning multi-dimensional human preference for text-to-image generation",
+    "authors": "Zhang, Sixian et al.",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhang2024generative",
+    "type": "article",
+    "title": "Generative verifiers: Reward modeling as next-token prediction",
+    "authors": "Zhang, Lunjun et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2408.15240",
+    "arxiv": "2408.15240",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gao2024llm",
+    "type": "article",
+    "title": "Llm critics help catch bugs in mathematics: Towards a better mathematical verifier with natural language feedback",
+    "authors": "Gao, Bofei et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.14024",
+    "arxiv": "2406.14024",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "mahan2024generative",
+    "type": "article",
+    "title": "Generative reward models",
+    "authors": "Mahan, Dakota et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.12832",
+    "arxiv": "2410.12832",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yuan2024self",
+    "type": "inproceedings",
+    "title": "Self-rewarding language models",
+    "authors": "Yuan, Weizhe et al.",
+    "year": "2024",
+    "venue": "Forty-first International Conference on Machine Learning",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wu2024meta",
+    "type": "article",
+    "title": "Meta-rewarding language models: Self-improving alignment with llm-as-a-meta-judge",
+    "authors": "Wu, Tianhao et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2407.19594",
+    "arxiv": "2407.19594",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "chen2024mj",
+    "type": "article",
+    "title": "MJ-bench: Is your multimodal reward model really a good judge for text-to-image generation?",
+    "authors": "Chen, Zhaorun et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2407.04842",
+    "arxiv": "2407.04842",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "chen2024mllm",
+    "type": "inproceedings",
+    "title": "Mllm-as-a-judge: Assessing multimodal llm-as-a-judge with vision-language benchmark",
+    "authors": "Chen, Dongping et al.",
+    "year": "2024",
+    "venue": "Forty-first International Conference on Machine Learning",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "liu2024acemath",
+    "type": "article",
+    "title": "Acemath: Advancing frontier math reasoning with post-training and reward modeling",
+    "authors": "Liu, Zihan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.15084",
+    "arxiv": "2412.15084",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "kim2024evaluating",
+    "type": "article",
+    "title": "Evaluating robustness of reward models for mathematical reasoning",
+    "authors": "Kim, Sunghwan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.01729",
+    "arxiv": "2410.01729",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "li2024evocodebench",
+    "type": "article",
+    "title": "Evocodebench: An evolving code generation benchmark with domain-specific evaluations",
+    "authors": "Li, Jia et al.",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "li2024deveval",
+    "type": "article",
+    "title": "Deveval: A manually-annotated code generation benchmark aligned with real-world code repositories",
+    "authors": "Li, Jia et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2405.19856",
+    "arxiv": "2405.19856",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "tan2024judgebench",
+    "type": "article",
+    "title": "Judgebench: A benchmark for evaluating llm-based judges",
+    "authors": "Tan, Sijun et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.12784",
+    "arxiv": "2410.12784",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "lambert2024rewardbench",
+    "type": "article",
+    "title": "Rewardbench: Evaluating reward models for language modeling",
+    "authors": "Lambert, Nathan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2403.13787",
+    "arxiv": "2403.13787",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "jin2024rag",
+    "type": "article",
+    "title": "Rag-rewardbench: Benchmarking reward models in retrieval augmented generation for preference alignment",
+    "authors": "Jin, Zhuoran et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.13746",
+    "arxiv": "2412.13746",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2024rmb",
+    "type": "article",
+    "title": "RMB: Comprehensively benchmarking reward models in LLM alignment",
+    "authors": "Zhou, Enyu et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.09893",
+    "arxiv": "2410.09893",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gureja2024m",
+    "type": "article",
+    "title": "M-RewardBench: Evaluating reward models in multilingual settings",
+    "authors": "Gureja, Srishti et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.15522",
+    "arxiv": "2410.15522",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2024rm",
+    "type": "article",
+    "title": "Rm-bench: Benchmarking reward models of language models with subtlety and style",
+    "authors": "Liu, Yantao et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.16184",
+    "arxiv": "2410.16184",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "cui2024or",
+    "type": "article",
+    "title": "Or-bench: An over-refusal benchmark for large language models",
+    "authors": "Cui, Justin et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2405.20947",
+    "arxiv": "2405.20947",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zheng2024processbench",
+    "type": "article",
+    "title": "Processbench: Identifying process errors in mathematical reasoning",
+    "authors": "Zheng, Chujie et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.06559",
+    "arxiv": "2412.06559",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "liu2024skywork",
+    "type": "article",
+    "title": "Skywork-reward: Bag of tricks for reward modeling in llms",
+    "authors": "Liu, Chris Yuhao et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.18451",
+    "arxiv": "2410.18451",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yu2024self",
+    "type": "article",
+    "title": "Self-generated critiques boost reward modeling for language models",
+    "authors": "Yu, Yue et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2411.16646",
+    "arxiv": "2411.16646",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "li2024superfiltering",
+    "type": "article",
+    "title": "Superfiltering: Weak-to-strong data filtering for fast instruction-tuning",
+    "authors": "Li, Ming et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.00530",
+    "arxiv": "2402.00530",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wu2024rose",
+    "type": "article",
+    "title": "Rose: A reward-oriented data selection framework for llm task-specific instruction tuning",
+    "authors": "Wu, Yang et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.00631",
+    "arxiv": "2412.00631",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2024rrm",
+    "type": "article",
+    "title": "Rrm: Robust reward model training mitigates reward hacking",
+    "authors": "Liu, Tianqi et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2409.13156",
+    "arxiv": "2409.13156",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "he2024improving",
+    "type": "article",
+    "title": "Improving machine translation with human feedback: An exploration of quality estimation as a reward model",
+    "authors": "He, Zhiwei et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2401.12873",
+    "arxiv": "2401.12873",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhuo2024bigcodebench",
+    "type": "article",
+    "title": "Bigcodebench: Benchmarking code generation with diverse function calls and complex instructions",
+    "authors": "Zhuo, Terry Yue et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.15877",
+    "arxiv": "2406.15877",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "jain2024livecodebench",
+    "type": "article",
+    "title": "Livecodebench: Holistic and contamination free evaluation of large language models for code",
+    "authors": "Jain, Naman et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2403.07974",
+    "arxiv": "2403.07974",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "biyik2024batch",
+    "type": "article",
+    "title": "Batch active learning of reward functions from human preferences",
+    "authors": "Biyik, Erdem, Anari, Nima, Sadigh, Dorsa",
+    "year": "2024",
+    "venue": "ACM Transactions on Human-Robot Interaction",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "hu2024scalable",
+    "type": "article",
+    "title": "Scalable and accurate graph reasoning with llm-based multi-agents",
+    "authors": "Hu, Yuwei et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.05130",
+    "arxiv": "2410.05130",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "agent"
+    ]
+  },
+  {
+    "id": "anastassiou2024seed",
+    "type": "article",
+    "title": "Seed-tts: A family of high-quality versatile speech generation models",
+    "authors": "Anastassiou, Philip et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2406.02430",
+    "arxiv": "2406.02430",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "meng2024simpo",
+    "type": "article",
+    "title": "Simpo: Simple preference optimization with a reference-free reward",
+    "authors": "Meng, Yu, Xia, Mengzhou, Chen, Danqi",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Richemond2024OfflineRR",
+    "type": "article",
+    "title": "Offline Regularised Reinforcement Learning for Large Language Models Alignment",
+    "authors": "Pierre H. Richemond et al.",
+    "year": "2024",
+    "venue": "ArXiv",
+    "arxiv": "",
+    "url": "https://api.semanticscholar.org/CorpusID:270095388",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yoon2024tlcr",
+    "type": "article",
+    "title": "Tlcr: Token-level continuous reward for fine-grained reinforcement learning from human feedback",
+    "authors": "Yoon, Eunseop et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2407.16574",
+    "arxiv": "2407.16574",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2024t",
+    "type": "article",
+    "title": "T-reg: Preference optimization with token-level reward regularization",
+    "authors": "Zhou, Wenxuan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2412.02685",
+    "arxiv": "2412.02685",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "rojas2024burning",
+    "type": "article",
+    "title": "Burning RED: Unlocking subtask-driven reinforcement learning and risk-awareness in average-reward markov decision processes",
+    "authors": "Rojas, Juan Sebastian, Lee, Chi-Guhn",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.10578",
+    "arxiv": "2410.10578",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yang2024metaaligner",
+    "type": "article",
+    "title": "Metaaligner: Towards generalizable multi-objective alignment of language models",
+    "authors": "Yang, Kailai et al.",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "yang2024rewards",
+    "type": "article",
+    "title": "Rewards-in-context: Multi-objective alignment of foundation models with dynamic preference adjustment",
+    "authors": "Yang, Rui et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.10207",
+    "arxiv": "2402.10207",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shao2024deepseekmath",
+    "type": "article",
+    "title": "Deepseekmath: Pushing the limits of mathematical reasoning in open language models",
+    "authors": "Shao, Zhihong et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.03300",
+    "arxiv": "2402.03300",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "yang2024qwen2",
+    "type": "article",
+    "title": "Qwen2. 5-math technical report: Toward mathematical expert model via self-improvement",
+    "authors": "Yang, An et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2409.12122",
+    "arxiv": "2409.12122",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "gao2024designing",
+    "type": "article",
+    "title": "On designing effective rl reward at training time for llm reasoning",
+    "authors": "Gao, Jiaxuan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.15115",
+    "arxiv": "2410.15115",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "he2024advancing",
+    "type": "inproceedings",
+    "title": "Advancing Process Verification for Large Language Models via Tree-Based Preference Learning",
+    "authors": "He, Mingqian et al.",
+    "year": "2024",
+    "venue": "EMNLP",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2024math",
+    "type": "inproceedings",
+    "title": "Math-shepherd: Verify and reinforce llms step-by-step without human annotations",
+    "authors": "Wang, Peiyi et al.",
+    "year": "2024",
+    "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "dou2024stepcoder",
+    "type": "inproceedings",
+    "title": "StepCoder: Improving Code Generation with Reinforcement Learning from Compiler Feedback",
+    "authors": "Dou, Shihan et al.",
+    "year": "2024",
+    "venue": "62nd Annual Meeting of the Association for Computational Linguistics, ACL 2024, Bangkok, Thailand, Aug 11 2024-Aug 16 2024",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "dzabraev2024vlrm",
+    "type": "article",
+    "title": "Vlrm: Vision-language models act as reward models for image captioning",
+    "authors": "Dzabraev, Maksim, Kunitsyn, Alexander, Ivaniuta, Andrei",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2404.01911",
+    "arxiv": "2404.01911",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "fu2024tldr",
+    "type": "article",
+    "title": "Tldr: Token-level detective reward model for large vision language models",
+    "authors": "Fu, Deqing et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.04734",
+    "arxiv": "2410.04734",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wallace2024diffusion",
+    "type": "inproceedings",
+    "title": "Diffusion model alignment using direct preference optimization",
+    "authors": "Wallace, Bram et al.",
+    "year": "2024",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wu2024multimodal",
+    "type": "article",
+    "title": "Multimodal large language models make text-to-image generative models align better",
+    "authors": "Wu, Xun et al.",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "yang2024dense",
+    "type": "article",
+    "title": "A dense reward view on aligning text-to-image diffusion with preference",
+    "authors": "Yang, Shentao, Chen, Tianqi, Zhou, Mingyuan",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.08265",
+    "arxiv": "2402.08265",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhang2024itercomp",
+    "type": "article",
+    "title": "Itercomp: Iterative composition-aware feedback learning from model gallery for text-to-image generation",
+    "authors": "Zhang, Xinchen et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2410.07171",
+    "arxiv": "2410.07171",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "eyring2024reno",
+    "type": "article",
+    "title": "Reno: Enhancing one-step text-to-image models through reward-based noise optimization",
+    "authors": "Eyring, Luca et al.",
+    "year": "2024",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "lee2024parrot",
+    "type": "inproceedings",
+    "title": "Parrot: Pareto-optimal multi-reward reinforcement learning framework for text-to-image generation",
+    "authors": "Lee, Seung Hyun et al.",
+    "year": "2024",
+    "venue": "European Conference on Computer Vision",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "cideron2024musicrl",
+    "type": "article",
+    "title": "Musicrl: Aligning music generation to human preferences",
+    "authors": "Cideron, Geoffrey et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.04229",
+    "arxiv": "2402.04229",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liao2024baton",
+    "type": "article",
+    "title": "Baton: Aligning text-to-audio model with human preference feedback",
+    "authors": "Liao, Huan et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.00744",
+    "arxiv": "2402.00744",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shao2024deepseekmathpushinglimitsmathematical",
+    "type": "misc",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "authors": "Zhihong Shao et al.",
+    "year": "2024",
+    "venue": "arXiv",
+    "arxiv": "2402.03300",
+    "url": "https://arxiv.org/abs/2402.03300",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "Gao2024_SC_MCTS",
+    "type": "article",
+    "title": "Interpretable Contrastive Monte Carlo Tree Search Reasoning",
+    "authors": "Zitian Gao et al.",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "arxiv": "2410.01707",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "Bi2024_ForestOfThought",
+    "type": "article",
+    "title": "Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning",
+    "authors": "Zhenni Bi et al.",
+    "year": "2024",
+    "venue": "arXiv preprint",
+    "arxiv": "2412.09078",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "Zhang2024LearningToCheck",
+    "type": "inproceedings",
+    "title": "Learning to Check: Unleashing Potentials for Self-Correction in Large Language Models",
+    "authors": "Che Zhang et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2402.13035",
+    "arxiv": "2402.13035",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Wu2024KeyConditionVerification",
+    "type": "inproceedings",
+    "title": "Large Language Models Can Self-Correct with Key Condition Verification",
+    "authors": "Zhenyu Wu et al.",
+    "year": "2024",
+    "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Yu2024CriticRM",
+    "type": "article",
+    "title": "Self-Generated Critiques Boost Reward Modeling for Language Models",
+    "authors": "Yue Yu et al.",
+    "year": "2024",
+    "venue": "arXiv preprint arXiv:2411.16646",
+    "arxiv": "2411.16646",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Tyen2024LLMErrorLocation",
+    "type": "inproceedings",
+    "title": "LLMs cannot find reasoning errors, but can correct them given the error location",
+    "authors": "Gladys Tyen, Hassan Mansoor, Victor C\\u{a",
+    "year": "2024",
+    "venue": "Findings of the Association for Computational Linguistics: ACL 2024",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhang2024step",
+    "type": "inproceedings",
+    "title": "Step Optimization Feedback Mechanism",
+    "authors": "Zhang, Y., others",
+    "year": "2024",
+    "venue": "Proceedings of NeurIPS 2024",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Step+Optimization+Feedback+Mechanism&author=Y+Zhang&publication_year=2024",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "weng2024dynamic",
+    "type": "inproceedings",
+    "title": "Dynamic Reward Signal Mechanism",
+    "authors": "Weng, Y., others",
+    "year": "2024",
+    "venue": "Proceedings of ICLR 2024",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Dynamic+Reward+Signal+Mechanism&author=Y+Weng&publication_year=2024",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhou2024adaptive",
+    "type": "inproceedings",
+    "title": "Adaptive Reward Mechanism",
+    "authors": "Zhou, H., others",
+    "year": "2024",
+    "venue": "Proceedings of NeurIPS 2024",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Adaptive+Reward+Mechanism&author=H+Zhou&publication_year=2024",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "madaan2024integrated",
+    "type": "inproceedings",
+    "title": "Integrated Feedback Mechanism",
+    "authors": "Madaan, A., others",
+    "year": "2024",
+    "venue": "Proceedings of NeurIPS 2024",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Integrated+Feedback+Mechanism&author=A+Madaan&publication_year=2024",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "RM-R1",
+    "type": "article",
+    "title": "RM-R1: Reward Modeling as Reasoning",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2024",
+    "venue": "Journal of Artificial Intelligence",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2505.02387",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "CoT-RM",
+    "type": "article",
+    "title": "Unified Multimodal Chain-of-Thought Reward Model through Reinforcement Fine-Tuning",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2024",
+    "venue": "Proceedings of the Neural Information Processing Systems (NeurIPS)",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2505.03318",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "DPRM",
+    "type": "article",
+    "title": "DPRM: A Dual Implicit Process Reward Model in Multi-Hop Question Answering",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2024",
+    "venue": "Journal of Machine Learning Research",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2511.08364",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "RM-CoT",
+    "type": "article",
+    "title": "Reward Modeling and Chain-of-Thought in Large Language Models",
+    "authors": "Author1, FirstName, Author2, LastName",
+    "year": "2024",
+    "venue": "Proceedings of the Conference on Neural Information Processing Systems (NeurIPS)",
+    "arxiv": "",
+    "url": "https://arxiv.org/abs/2406.06592",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhao2024recommender",
+    "type": "article",
+    "title": "Recommender systems in the era of large language models (llms)",
+    "authors": "Zhao, Zihuai, others",
+    "year": "2024",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "jin2024large",
+    "type": "article",
+    "title": "Large language models on graphs: A comprehensive survey",
+    "authors": "Jin, Bowen, others",
+    "year": "2024",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2023evaluating",
+    "type": "article",
+    "title": "Evaluating the logical reasoning ability of chatgpt and gpt-4",
+    "authors": "Liu, Hanmeng et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2304.03439",
+    "arxiv": "2304.03439",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "zhou2023survey",
+    "type": "article",
+    "title": "A survey of large language models in medicine: Progress, application, and challenge",
+    "authors": "Zhou, Hongjian et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2311.05112",
+    "arxiv": "2311.05112",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liu2023pre",
+    "type": "article",
+    "title": "Pre-train, prompt, and predict: A systematic survey of prompting methods in natural language processing",
+    "authors": "Liu, Pengfei et al.",
+    "year": "2023",
+    "venue": "ACM computing surveys",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "achiam2023gpt",
+    "type": "article",
+    "title": "Gpt-4 technical report",
+    "authors": "Achiam, Josh et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2303.08774",
+    "arxiv": "2303.08774",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "jiang2023llm",
+    "type": "article",
+    "title": "Llm-blender: Ensembling large language models with pairwise ranking and generative fusion",
+    "authors": "Jiang, Dongfu, Ren, Xiang, Lin, Bill Yuchen",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2306.02561",
+    "arxiv": "2306.02561",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wang2023math",
+    "type": "article",
+    "title": "Math-shepherd: Verify and reinforce llms step-by-step without human annotations",
+    "authors": "Wang, Peiyi et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2312.08935",
+    "arxiv": "2312.08935",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "xu2023imagereward",
+    "type": "article",
+    "title": "Imagereward: Learning and evaluating human preferences for text-to-image generation",
+    "authors": "Xu, Jiazheng et al.",
+    "year": "2023",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wu2023human",
+    "type": "article",
+    "title": "Human preference score v2: A solid benchmark for evaluating human preferences of text-to-image synthesis",
+    "authors": "Wu, Xiaoshi et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2306.09341",
+    "arxiv": "2306.09341",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "kirstain2023pick",
+    "type": "article",
+    "title": "Pick-a-pic: An open dataset of user preferences for text-to-image generation",
+    "authors": "Kirstain, Yuval et al.",
+    "year": "2023",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2023helpsteer",
+    "type": "article",
+    "title": "Helpsteer: Multi-attribute helpfulness dataset for steerlm",
+    "authors": "Wang, Zhilin et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2311.09528",
+    "arxiv": "2311.09528",
+    "url": "",
+    "categories": [
+      "discriminative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zheng2023judging",
+    "type": "article",
+    "title": "Judging llm-as-a-judge with mt-bench and chatbot arena",
+    "authors": "Zheng, Lianmin et al.",
+    "year": "2023",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "generative"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "li2023generative",
+    "type": "article",
+    "title": "Generative judge for evaluating alignment",
+    "authors": "Li, Junlong et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2310.05470",
+    "arxiv": "2310.05470",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "klissarov2023motif",
+    "type": "article",
+    "title": "Motif: Intrinsic motivation from artificial intelligence feedback",
+    "authors": "Klissarov, Martin et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2310.00166",
+    "arxiv": "2310.00166",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "madaan2023self",
+    "type": "article",
+    "title": "Self-refine: Iterative refinement with self-feedback",
+    "authors": "Madaan, Aman et al.",
+    "year": "2023",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "du2023mods",
+    "type": "article",
+    "title": "Mods: Model-oriented data selection for instruction tuning",
+    "authors": "Du, Qianlong, Zong, Chengqing, Zhang, Jiajun",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2311.15653",
+    "arxiv": "2311.15653",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "deng2023reward",
+    "type": "article",
+    "title": "Reward-augmented decoding: Efficient controlled text generation with a unidirectional reward model",
+    "authors": "Deng, Haikang, Raffel, Colin",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2310.09520",
+    "arxiv": "2310.09520",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shinn2023reflexion",
+    "type": "article",
+    "title": "Reflexion: Language agents with verbal reinforcement learning",
+    "authors": "Shinn, Noah et al.",
+    "year": "2023",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "agent"
+    ]
+  },
+  {
+    "id": "ma2023let",
+    "type": "article",
+    "title": "Let's reward step by step: Step-Level reward model as the Navigators for Reasoning",
+    "authors": "Ma, Qianli et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2310.10080",
+    "arxiv": "2310.10080",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "lee2023rlaif",
+    "type": "article",
+    "title": "Rlaif: Scaling reinforcement learning from human feedback with ai feedback",
+    "authors": "Lee, Harrison et al.",
+    "year": "2023",
+    "venue": "",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "rafailov2023direct",
+    "type": "article",
+    "title": "Direct preference optimization: Your language model is secretly a reward model",
+    "authors": "Rafailov, Rafael et al.",
+    "year": "2023",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "kwon2023reward",
+    "type": "article",
+    "title": "Reward design with language models",
+    "authors": "Kwon, Minae et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2303.00001",
+    "arxiv": "2303.00001",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "wu2023fine",
+    "type": "article",
+    "title": "Fine-grained human feedback gives better rewards for language model training",
+    "authors": "Wu, Zeqiu et al.",
+    "year": "2023",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "touvron2023llama",
+    "type": "article",
+    "title": "Llama 2: Open foundation and fine-tuned chat models",
+    "authors": "Touvron, Hugo et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2307.09288",
+    "arxiv": "2307.09288",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "lightman2023let",
+    "type": "inproceedings",
+    "title": "Let's verify step by step",
+    "authors": "Lightman, Hunter et al.",
+    "year": "2023",
+    "venue": "The Twelfth International Conference on Learning Representations",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shojaee2023execution",
+    "type": "article",
+    "title": "Execution-based code generation using deep reinforcement learning",
+    "authors": "Shojaee, Parshin et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2301.13816",
+    "arxiv": "2301.13816",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "rocamonde2023vision",
+    "type": "article",
+    "title": "Vision-language models are zero-shot reward models for reinforcement learning",
+    "authors": "Rocamonde, Juan et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2310.12921",
+    "arxiv": "2310.12921",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "zhao2023test",
+    "type": "article",
+    "title": "Test-time adaptation with clip reward for zero-shot generalization in vision-language models",
+    "authors": "Zhao, Shuai et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2305.18010",
+    "arxiv": "2305.18010",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "yu2023cgt",
+    "type": "inproceedings",
+    "title": "Cgt-gan: Clip-guided text gan for image captioning",
+    "authors": "Yu, Jiarui et al.",
+    "year": "2023",
+    "venue": "Proceedings of the 31st ACM international conference on multimedia",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "black2023training",
+    "type": "article",
+    "title": "Training diffusion models with reinforcement learning",
+    "authors": "Black, Kevin et al.",
+    "year": "2023",
+    "venue": "arXiv preprint arXiv:2305.13301",
+    "arxiv": "2305.13301",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "fan2023dpok",
+    "type": "article",
+    "title": "Dpok: Reinforcement learning for fine-tuning text-to-image diffusion models",
+    "authors": "Fan, Ying et al.",
+    "year": "2023",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "Feng2023_TSLLM",
+    "type": "article",
+    "title": "AlphaZero-like Tree-Search can Guide Large Language Model Decoding and Training",
+    "authors": "Xidong Feng et al.",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "arxiv": "2309.17179",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Zheng2023_ProgressiveHint",
+    "type": "article",
+    "title": "Progressive-Hint Prompting Improves Reasoning in Large Language Models",
+    "authors": "Chuanyang Zheng et al.",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "arxiv": "2304.09797",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math"
+    ]
+  },
+  {
+    "id": "liu2023logical",
+    "type": "inproceedings",
+    "title": "Logical Consistency Reward Mechanism",
+    "authors": "Liu, X., others",
+    "year": "2023",
+    "venue": "Proceedings of NeurIPS 2023",
+    "arxiv": "",
+    "url": "https://scholar.google.com/scholar_lookup?title=Logical+Consistency+Reward+Mechanism&author=X+Liu&publication_year=2023",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "hu2023survey",
+    "type": "article",
+    "title": "A survey of knowledge enhanced pre-trained language models",
+    "authors": "Hu, Linmei, others",
+    "year": "2023",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "valmeekam2022large",
+    "type": "inproceedings",
+    "title": "Large language models still can't plan (a benchmark for LLMs on planning and reasoning about change)",
+    "authors": "Valmeekam, Karthik et al.",
+    "year": "2022",
+    "venue": "NeurIPS 2022 Foundation Models for Decision Making Workshop",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "math",
+      "agent"
+    ]
+  },
+  {
+    "id": "wiggins2022opportunities",
+    "type": "article",
+    "title": "On the opportunities and risks of foundation models for natural language processing in radiology",
+    "authors": "Wiggins, Walter F, Tejani, Ali S",
+    "year": "2022",
+    "venue": "Radiology: Artificial Intelligence",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "ouyang2022training",
+    "type": "article",
+    "title": "Training language models to follow instructions with human feedback",
+    "authors": "Ouyang, Long et al.",
+    "year": "2022",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "bai2022training",
+    "type": "article",
+    "title": "Training a helpful and harmless assistant with reinforcement learning from human feedback",
+    "authors": "Bai, Yuntao et al.",
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2204.05862",
+    "arxiv": "2204.05862",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "gleave2022uncertainty",
+    "type": "article",
+    "title": "Uncertainty estimation for language reward models",
+    "authors": "Gleave, Adam, Irving, Geoffrey",
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2203.07472",
+    "arxiv": "2203.07472",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "bai2022constitutional",
+    "type": "article",
+    "title": "Constitutional ai: Harmlessness from ai feedback",
+    "authors": "Bai, Yuntao et al.",
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2212.08073",
+    "arxiv": "2212.08073",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "le2022coderl",
+    "type": "article",
+    "title": "Coderl: Mastering code generation through pretrained models and deep reinforcement learning",
+    "authors": "Le, Hung et al.",
+    "year": "2022",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "cho2022fine",
+    "type": "article",
+    "title": "Fine-grained image captioning with clip reward",
+    "authors": "Cho, Jaemin et al.",
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2205.13115",
+    "arxiv": "2205.13115",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "li2022blip",
+    "type": "InProceedings",
+    "title": "{BLIP",
+    "authors": "Li, Junnan et al.",
+    "year": "2022",
+    "venue": "Proceedings of the 39th International Conference on Machine Learning",
+    "arxiv": "",
+    "url": "https://proceedings.mlr.press/v162/li22n.html",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "zhu2022multi",
+    "type": "article",
+    "title": "Multi-modal knowledge graph construction and application: A survey",
+    "authors": "Zhu, Xiangru, others",
+    "year": "2022",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "askell2021general",
+    "type": "article",
+    "title": "A general language assistant as a laboratory for alignment",
+    "authors": "Askell, Amanda et al.",
+    "year": "2021",
+    "venue": "arXiv preprint arXiv:2112.00861",
+    "arxiv": "2112.00861",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "chen2021evaluating",
+    "type": "article",
+    "title": "Evaluating large language models trained on code",
+    "authors": "Chen, Mark et al.",
+    "year": "2021",
+    "venue": "arXiv preprint arXiv:2107.03374",
+    "arxiv": "2107.03374",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "code"
+    ]
+  },
+  {
+    "id": "radford2021learning",
+    "type": "inproceedings",
+    "title": "Learning transferable visual models from natural language supervision",
+    "authors": "Radford, Alec et al.",
+    "year": "2021",
+    "venue": "International conference on machine learning",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "krause2020gedi",
+    "type": "article",
+    "title": "Gedi: Generative discriminator guided sequence generation",
+    "authors": "Krause, Ben et al.",
+    "year": "2020",
+    "venue": "arXiv preprint arXiv:2009.06367",
+    "arxiv": "2009.06367",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "biyik2020active",
+    "type": "article",
+    "title": "Active preference-based gaussian process regression for reward learning",
+    "authors": "B{\\i",
+    "year": "2020",
+    "venue": "arXiv preprint arXiv:2005.02575",
+    "arxiv": "2005.02575",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "stiennon2020learning",
+    "type": "article",
+    "title": "Learning to summarize with human feedback",
+    "authors": "Stiennon, Nisan et al.",
+    "year": "2020",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "ziegler2019fine",
+    "type": "article",
+    "title": "Fine-tuning language models from human preferences",
+    "authors": "Ziegler, Daniel M et al.",
+    "year": "2019",
+    "venue": "arXiv preprint arXiv:1909.08593",
+    "arxiv": "1909.08593",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "biyik2019asking",
+    "type": "article",
+    "title": "Asking easy questions: A user-friendly approach to active reward learning",
+    "authors": "B{\\i",
+    "year": "2019",
+    "venue": "arXiv preprint arXiv:1910.04365",
+    "arxiv": "1910.04365",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Wang_Geng_2019",
+    "type": "article",
+    "title": "Theoretical Analysis of Label Distribution Learning",
+    "authors": "Wang, Jing, Geng, Xin",
+    "year": "2019",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv": "",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/4461",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "radford2018improving",
+    "type": "article",
+    "title": "Improving language understanding by generative pre-training",
+    "authors": "Radford, Alec et al.",
+    "year": "2018",
+    "venue": "",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "christiano2017deep",
+    "type": "article",
+    "title": "Deep reinforcement learning from human preferences",
+    "authors": "Christiano, Paul F et al.",
+    "year": "2017",
+    "venue": "Advances in neural information processing systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "sadigh2017active",
+    "type": "article",
+    "title": "Active preference-based learning of reward functions",
+    "authors": "Sadigh, Dorsa et al.",
+    "year": "2017",
+    "venue": "",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "thurstone2017law",
+    "type": "incollection",
+    "title": "A law of comparative judgment",
+    "authors": "Thurstone, Louis L",
+    "year": "2017",
+    "venue": "Scaling",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "schulman2017proximal",
+    "type": "article",
+    "title": "Proximal policy optimization algorithms",
+    "authors": "Schulman, John et al.",
+    "year": "2017",
+    "venue": "arXiv preprint arXiv:1707.06347",
+    "arxiv": "1707.06347",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "heusel2017gans",
+    "type": "inproceedings",
+    "title": "Advances in Neural Information Processing Systems",
+    "authors": "Heusel, Martin et al.",
+    "year": "2017",
+    "venue": "Advances in Neural Information Processing Systems",
+    "arxiv": "",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/8a1d694707eb0fefe65871369074926d-Paper.pdf",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "lin2017focal",
+    "type": "INPROCEEDINGS",
+    "title": "2017 IEEE International Conference on Computer Vision (ICCV)",
+    "authors": "Lin, Tsung-Yi et al.",
+    "year": "2017",
+    "venue": "2017 IEEE International Conference on Computer Vision (ICCV)",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2017knowledge",
+    "type": "article",
+    "title": "Knowledge graph embedding: A survey of approaches and applications",
+    "authors": "Wang, Quan, others",
+    "year": "2017",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "roijers2013survey",
+    "type": "article",
+    "title": "A survey of multi-objective sequential decision-making",
+    "authors": "Roijers, Diederik M et al.",
+    "year": "2013",
+    "venue": "Journal of Artificial Intelligence Research",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "barto2012intrinsic",
+    "type": "incollection",
+    "title": "Intrinsic motivation and reinforcement learning",
+    "authors": "Barto, Andrew G",
+    "year": "2012",
+    "venue": "Intrinsically motivated learning in natural and artificial systems",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "lin-2004-rouge",
+    "type": "inproceedings",
+    "title": "{ROUGE",
+    "authors": "Lin, Chin-Yew",
+    "year": "2004",
+    "venue": "Text Summarization Branches Out",
+    "arxiv": "",
+    "url": "https://aclanthology.org/W04-1013/",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "papineni2002bleu",
+    "type": "inproceedings",
+    "title": "{BLEU",
+    "authors": "Papineni, Kishore et al.",
+    "year": "2002",
+    "venue": "Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics (ACL 2002)",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "sutton1999between",
+    "type": "article",
+    "title": "Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+    "authors": "Sutton, Richard S, Precup, Doina, Singh, Satinder",
+    "year": "1999",
+    "venue": "Artificial intelligence",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "Thurstone1994ALO",
+    "type": "article",
+    "title": "A law of comparative judgment.",
+    "authors": "Louis Leon Thurstone",
+    "year": "1994",
+    "venue": "Psychological Review",
+    "arxiv": "",
+    "url": "https://api.semanticscholar.org/CorpusID:144782881",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "bradley1952rank",
+    "type": "article",
+    "title": "Rank analysis of incomplete block designs: I. the method of paired comparisons",
+    "authors": "Bradley, Ralph Allan, Terry, Milton E",
+    "year": "1952",
+    "venue": "Biometrika",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "shenactive",
+    "type": "inproceedings",
+    "title": "Active Reward Modeling: Adaptive Preference Labeling for Large Language Model Alignment",
+    "authors": "Shen, Yunyi, Sun, Hao, Ton, Jean-Francois",
+    "year": "",
+    "venue": "Forty-second International Conference on Machine Learning",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "liurltf",
+    "type": "article",
+    "title": "RLTF: Reinforcement Learning from Unit Test Feedback",
+    "authors": "Liu, Jiate et al.",
+    "year": "",
+    "venue": "Transactions on Machine Learning Research",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "general"
+    ]
+  },
+  {
+    "id": "learning11r1",
+    "type": "article",
+    "title": "R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement Learning",
+    "authors": "Learning, Through Stable Reinforcement",
+    "year": "",
+    "venue": "Policy",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "general"
+    ],
+    "domains": [
+      "multimodal"
+    ]
+  },
+  {
+    "id": "wang2021context",
+    "type": "article",
+    "title": "How context or knowledge can benefit healthcare question answering?",
+    "authors": "Wang, Xiaoli, others",
+    "year": "",
+    "venue": "TKDE",
+    "arxiv": "",
+    "url": "",
+    "categories": [
+      "other"
+    ],
+    "domains": [
+      "medical"
+    ]
+  }
+]
