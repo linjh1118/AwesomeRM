@@ -397,6 +397,7 @@ Reward models guide generation and selection during inference.
 - **Active preference-based learning of reward functions** - Sadigh, Dorsa et al., 2017. 
 - **Active Reward Modeling: Adaptive Preference Labeling for Large Language Model Alignment** - Shen, Yunyi, Sun, Hao, Ton, Jean-Francois, . Forty-second International Conference on Machine Learning
 - **R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement Learning** - Learning, Through Stable Reinforcement, . Policy
+- **[Reward Auditor: Inference on Reward Modeling Suitability in Real-World Perturbed Scenarios](https://arxiv.org/abs/2512.00920)** - Zang, Jianxiang et al., 2025. arXiv:2512.00920
 
 ### Papers by Domain
 
